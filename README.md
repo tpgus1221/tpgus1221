@@ -9,7 +9,7 @@ Spring Boot와 AWS 기반의 백엔드 개발에 관심이 있습니다.
 
 <br/>
 
-## 👨‍💻 About Me
+## About Me
 
 *  Java와 Spring Boot 기반 백엔드 개발을 공부하고 있습니다.
 *  AWS를 활용한 서비스 배포와 운영 환경 구성에 관심이 있습니다.
@@ -17,7 +17,7 @@ Spring Boot와 AWS 기반의 백엔드 개발에 관심이 있습니다.
 
 <br/>
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Backend
 
